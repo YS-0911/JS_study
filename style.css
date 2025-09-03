@@ -1,0 +1,72 @@
+/* 초기화 */
+*{padding: 0; margin: 0; text-decoration: none; color: black; list-style: none; user-select: none;}
+
+body {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2vw;
+  padding-top: 2%;
+}
+h1 {
+  font-size: 3vw;
+}
+
+/* 문제 박스 디자인 */
+.quest {
+  background-color: #eef6ff;
+  width: 30vw;
+  height: 10vw;
+  font-size: 1vw;
+  padding: 2vw;
+  box-sizing: border-box;
+  border-radius: 2vw;
+  position: relative;
+}
+.quest:last-of-type{
+  height: 16vw;
+}
+.write_box {
+  width: 17vw;
+  height: 1.8vw;
+  margin-top: 1vw;
+  padding: 0 25px 0 25px;
+  margin-right: 1vw;
+  font-size: 1vw;
+  line-height: 1.8vw;
+  border-radius: 20vw;
+  border: 0.1vw solid rgb(82, 92, 84);
+}
+.btn {
+  width: 2.8vw;
+  height: 2.8vw;
+  border-radius: 100px;
+  font-size: 1vw;
+  position: absolute;
+  right: 1.7vw;
+  bottom: 1.7vw;
+  border: 0.1vw solid rgb(82, 92, 84);
+  background-color: rgb(231, 255, 236);
+  line-height: 2.8vw;
+}
+.btn:hover {
+  cursor: pointer;
+  background-color: rgb(82, 92, 84);
+  color: #fff;
+}
+.btn:active {
+  scale: 0.9;
+  transition: ease-in-out;
+}
+ul {
+  margin-top: 1vw;
+}
+label {
+  font-size: 1vw;
+  margin-left: 0.4vw;
+}
+label:hover {
+  cursor: pointer;
+}
